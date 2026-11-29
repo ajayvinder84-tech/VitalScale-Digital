@@ -116,3 +116,42 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     });
   }
 }
+
+// How people find us (30 Nov 2026). Nothing here is a cookie and nothing leaves the browser until a
+// form is sent. We keep, for this visit only: campaign tags from the link (utm_source and friends),
+// the site the visitor came from, and the first page they opened. Each form also gets one optional
+// question, "How did you find us?". All of it travels with the form so Ajay can see what works.
+(function () {
+  var KEY = "vs-source", source = null;
+  try { source = JSON.parse(sessionStorage.getItem(KEY)); } catch (e) {}
+  if (!source) {
+    var query = new URLSearchParams(window.location.search), ref = "";
+    try { if (document.referrer && new URL(document.referrer).host !== window.location.host) ref = new URL(document.referrer).host; } catch (e) {}
+    source = {
+      utm_source: query.get("utm_source") || "", utm_medium: query.get("utm_medium") || "", utm_campaign: query.get("utm_campaign") || "",
+      referrer: ref, landing_page: window.location.pathname
+    };
+    try { sessionStorage.setItem(KEY, JSON.stringify(source)); } catch (e) {}
+  }
+  var OPTIONS = ["Google search", "Facebook", "Reddit", "LinkedIn", "Referral or word of mouth", "Other"];
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll('form[action="/api/enquiry"]').forEach(function (form, n) {
+      Object.keys(source).forEach(function (name) {
+        var input = document.createElement("input");
+        input.type = "hidden"; input.name = name; input.value = String(source[name]).slice(0, 120);
+        form.appendChild(input);
+      });
+      var button = form.querySelector("button[type=submit]");
+      if (!button || form.elements.found_us) return;
+      var id = "found-us-" + n, auditor = form.id === "at-form";
+      var field = document.createElement("div");
+      field.className = auditor ? "at-q at-field" : "field";
+      field.innerHTML = '<label for="' + id + '">How did you find us? <span class="' + (auditor ? "at-optional" : "optional") + '">(optional)</span></label>' +
+        '<select id="' + id + '" name="found_us"><option value="">Choose one</option>' +
+        OPTIONS.map(function (o) { return "<option>" + o + "</option>"; }).join("") + "</select>";
+      // In the Auditor Test it sits with the contact details; elsewhere, just above the consent tick.
+      var before = auditor ? form.querySelector(".at-check") : (form.querySelector(".consent") || button);
+      before.parentNode.insertBefore(field, before);
+    });
+  });
+})();

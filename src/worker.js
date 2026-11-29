@@ -47,9 +47,10 @@ export default {
       return handleEnquiry(request, env, ctx);
     }
     const response = await env.ASSETS.fetch(request);
-    // Old .html addresses (/pricing.html) get a temporary 307 redirect to the clean page from
-    // Cloudflare. Make it permanent (301) so Google moves the old address's ranking to the new one.
-    if (response.status === 307 && url.pathname.endsWith(".html")) {
+    // Old .html addresses (/pricing.html) and addresses with a slash on the end (/pricing/) get a
+    // temporary 307 redirect to the clean page from Cloudflare. Make it permanent (301) so Google
+    // moves the old address's ranking to the new one and stops reporting a redirect problem.
+    if (response.status === 307 && (url.pathname.endsWith(".html") || url.pathname.endsWith("/"))) {
       return new Response(null, { status: 301, headers: { Location: response.headers.get("Location") } });
     }
     return response;
@@ -106,6 +107,7 @@ async function handleEnquiry(request, env, ctx) {
   if (hasLogo && (logo.size > LOGO_MAX_BYTES || !LOGO_TYPES[logo.type])) {
     return json({ success: false, error: "Please choose a PNG, JPG or PDF logo under 3 MB, or leave it out." }, 400);
   }
+  const source = leadSource(form, page);
   const consent = form.get("marketing_consent") === "yes";
   const consentText = String(form.get("consent_text") ?? "").trim().slice(0, 400);
   const received = new Date().toLocaleString("en-AU", {
@@ -149,6 +151,8 @@ async function handleEnquiry(request, env, ctx) {
         "Consent wording": consent ? consentText : "Box not ticked",
         Received: `${received} (Melbourne time)`,
         "Sent from page": page,
+        "How they found us": source.found || "(not answered)",
+        "Lead source": source.text,
       }),
     });
   } catch (error) {
@@ -169,6 +173,7 @@ async function handleEnquiry(request, env, ctx) {
     page,
     marketing_consent: consent ? "YES" : "NO",
     received: `${received} (Melbourne time)`,
+    source: source.text,
   });
   // The logo email goes out in the background once the sign-up has been sent.
   if (canSendLogo) {
@@ -210,6 +215,7 @@ async function handleAuditorTest(form, env, ctx) {
   }
   const from = data.from.replace(/[^\w-]/g, "");
   const followUp = form.get("follow_up") === "yes";
+  const source = leadSource(form, AUDITOR_PAGE);
   const result = AUDITOR_TEST.score(answers);
   const priority = about.audit === "Within 3 months" && result.pct < 80;
 
@@ -247,6 +253,8 @@ async function handleAuditorTest(form, env, ctx) {
         [ABOUT.other.label]: data.other || "(none)",
         "Send the 2 follow-up emails": followUp ? "YES" : "NO",
         "Came from (?from=)": from || "(none)",
+        "How they found us": source.found || "(not answered)",
+        "Lead source": source.text,
         Received: `${received} (Melbourne time)`,
         "Sent from page": AUDITOR_PAGE,
       }),
@@ -269,6 +277,7 @@ async function handleAuditorTest(form, env, ctx) {
     page: AUDITOR_PAGE,
     marketing_consent: followUp ? "YES" : "NO",
     received: `${received} (Melbourne time)`,
+    source: source.text,
   });
   return json({ success: true });
 }
@@ -398,6 +407,20 @@ function sendToLeads(env, ctx, payload) {
       body: JSON.stringify(payload),
     }).catch((error) => console.error("Leads webhook failed", error)),
   );
+}
+
+// How the visitor found us: their own answer to "How did you find us?" (optional), plus what the
+// browser passed along (campaign tags in the link, the site they came from, the first page they
+// opened). Everything is trimmed and stripped to plain characters before it is used.
+const FOUND_US = ["Google search", "Facebook", "Reddit", "LinkedIn", "Referral or word of mouth", "Other"];
+function leadSource(form, page) {
+  const clean = (field, max) => String(form.get(field) ?? "").replace(/[^\w .:/?&=%+-]/g, "").trim().slice(0, max);
+  const found = FOUND_US.includes(String(form.get("found_us") ?? "")) ? String(form.get("found_us")) : "";
+  const utm = ["utm_source", "utm_medium", "utm_campaign"].map((field) => clean(field, 60)).filter(Boolean).join(" / ");
+  const referrer = clean("referrer", 120);
+  const landing = clean("landing_page", 120);
+  const text = [`Website form /${page}`, found, referrer && `from ${referrer}`, utm && `utm: ${utm}`, landing && `first page ${landing}`].filter(Boolean).join(" | ");
+  return { found, utm, referrer, landing, text };
 }
 
 function sendFailed() {

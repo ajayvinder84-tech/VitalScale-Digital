@@ -1,5 +1,5 @@
 // The Auditor Test (/auditor-test): one area per screen, then "about you", then details, then the
-// results. No cookies and nothing stored in the browser. The wording and scoring come from
+// results. No cookies, and no answers stored in the browser. The wording and scoring come from
 // auditor-test-data.js; the answers are sent once, to /api/enquiry, when "Show my results" is pressed.
 (function () {
   var T = window.AUDITOR_TEST;
