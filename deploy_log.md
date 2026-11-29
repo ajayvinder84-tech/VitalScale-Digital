@@ -3,6 +3,22 @@
 What went live on vitalscaledigital.com.au, newest first. (The older log is on Ajay's PC:
 D:\Claude Code\VitalScale\NDIS News\deploy_log.md.)
 
+## 30 Nov 2026: permanent redirects for addresses ending in a slash
+
+- **Why:** Search Console emailed "Redirect error" and "Alternative page with proper canonical tag"
+  (30 Nov). Tested every kind of old address locally: no loops and no chains, but addresses ending in a
+  slash (`/pricing/`, `/blog/`) answered with a temporary 307. Google can report those.
+- **What:** `wrangler.jsonc` now sends `/*/` through the Worker, and the Worker turns that 307 into a
+  permanent 301, the same as it already did for `.html` addresses. One hop to the clean address.
+- **Also:** `/ndis-policy-checklist` links to `/auditor-test` (same wording as the homepage link).
+- **Not fixed here:** `www.vitalscaledigital.com.au` serves the same pages as the address without
+  `www` (both are custom domains). The canonical tags point to the right one, which is what
+  "Alternative page with proper canonical tag" means, so nothing is broken. A redirect from `www` to
+  the plain address needs a Cloudflare Redirect Rule (dashboard, Ajay's login).
+- **Checked before publishing:** build x3, structured-data audit, all 29 pages at 1366px and 390px,
+  27 internal links, 20 old addresses tested.
+- **Not checked:** Search Console itself and the live site (not reachable from the cloud computer).
+
 ## 26 Nov 2026: realistic Google card and NDIS news section
 
 - **Homepage card:** the "found on Google" card is redrawn like a real phone search result (search bar,

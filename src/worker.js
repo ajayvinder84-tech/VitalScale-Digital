@@ -47,9 +47,10 @@ export default {
       return handleEnquiry(request, env, ctx);
     }
     const response = await env.ASSETS.fetch(request);
-    // Old .html addresses (/pricing.html) get a temporary 307 redirect to the clean page from
-    // Cloudflare. Make it permanent (301) so Google moves the old address's ranking to the new one.
-    if (response.status === 307 && url.pathname.endsWith(".html")) {
+    // Old .html addresses (/pricing.html) and addresses with a slash on the end (/pricing/) get a
+    // temporary 307 redirect to the clean page from Cloudflare. Make it permanent (301) so Google
+    // moves the old address's ranking to the new one and stops reporting a redirect problem.
+    if (response.status === 307 && (url.pathname.endsWith(".html") || url.pathname.endsWith("/"))) {
       return new Response(null, { status: 301, headers: { Location: response.headers.get("Location") } });
     }
     return response;
