@@ -3,6 +3,22 @@
 What went live on vitalscaledigital.com.au, newest first. (The older log is on Ajay's PC:
 D:\Claude Code\VitalScale\NDIS News\deploy_log.md.)
 
+## 30 Nov 2026: lead source tracking on every form
+
+- **What:** every form now sends, with the enquiry: campaign tags from the link (`utm_source`,
+  `utm_medium`, `utm_campaign`), the site the visitor came from and the first page they opened (kept
+  for the visit in sessionStorage, no cookie), plus one optional question, "How did you find us?".
+  The Worker cleans them and adds "How they found us" and "Lead source" to the Web3Forms email and a
+  `source` field to the Activepieces webhook.
+- **Privacy policy:** one sentence added about recording how people found us; date 30 November 2026.
+- **Also:** new meta description on `/ndis-policy-checklist`.
+- **Checked before publishing:** build x3, structured-data audit, 29 pages at 1366px and 390px,
+  27 internal links, the field on every form in a browser, pretend entries through the Worker (full,
+  empty and junk values). The two new sentences scored 60.5 on the humaniser (too short to pass);
+  Ajay saw the preview and said "yes, publish".
+- **To do elsewhere:** map `source` to the Leads sheet in the Activepieces flow (Ajay agent); use
+  UTM links on posts (Marketing Manager).
+
 ## 30 Nov 2026: permanent redirects for addresses ending in a slash
 
 - **Why:** Search Console emailed "Redirect error" and "Alternative page with proper canonical tag"
