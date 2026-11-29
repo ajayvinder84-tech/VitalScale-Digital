@@ -1278,3 +1278,6 @@ body, body::before { background: var(--page); }
 .changes-jump a:hover { border-color: var(--ink); }
 .change { scroll-margin-top: 100px; }
 .change-source { flex-wrap: wrap; }
+
+/* "How did you find us?" in the Auditor Test and the checklist form (the dark forms already style a select) */
+.at-field select, form:not(.enquiry) .field select { width: 100%; font: inherit; padding: 12px 14px; border: 1px solid var(--field-line); border-radius: 10px; background: var(--white); color: var(--ink); }
