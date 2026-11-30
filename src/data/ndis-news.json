@@ -1,34 +1,34 @@
 {
-  "last_checked": "2026-11-23",
+  "last_checked": "2026-11-30",
   "approved_by": "Automatic weekly check",
-  "approved_on": "2026-11-23",
+  "approved_on": "2026-11-30",
   "items": [
     {
-      "headline": "Plan management: new registrations paused from 18 November",
-      "whats_changing": "The NDIS Commission won't approve new applications to register for plan management, or add it, except in extenuating circumstances. Applications submitted before 18 November are assessed as usual.",
-      "who_it_affects": "Providers offering, or planning to offer, plan management",
-      "when": "From 18 November 2026",
-      "what_to_do": "If you planned to add plan management, read the Commission's page first. Current plan managers can keep it when re-registering.",
+      "headline": "Inducements ban in force: check your referral offers",
+      "whats_changing": "Providers can't offer cash, gift cards, vouchers or other benefits to get someone to choose them, stay with them or use more services. The Minister outlined the penalties on 26 November.",
+      "who_it_affects": "All providers, registered and unregistered",
+      "when": "In force since 20 November 2026",
+      "what_to_do": "Review any refer-a-friend rewards, sign-up gifts or similar offers against the NDIS Commission's provider fact sheet.",
       "status": "VERIFIED",
-      "source_url": "https://www.ndiscommission.gov.au/provider-registration/about-registration/changes-registration-plan-management-services",
-      "source_published": "2026-11-18"
+      "source_url": "https://www.health.gov.au/ministers/senator-the-hon-jenny-mcallister/media/multimillion-dollar-fines-and-potential-jail-time-for-cash-cigarettes-and-other-ndis-kickbacks-and-inducements",
+      "source_published": "2026-11-26"
     },
     {
-      "headline": "Reminder: 90-day claim window starts 1 December",
-      "whats_changing": "From 1 December, claims must be made within 90 days of delivering a support. The NDIA asks providers to submit outstanding claims now, as later claims won't be paid unless exceptional circumstances apply.",
+      "headline": "Reminder: 90-day claim window applies from 1 December",
+      "whats_changing": "From 1 December, claims must be submitted within 90 days of the day a support was delivered. Later claims won't be paid unless exceptional circumstances apply.",
       "who_it_affects": "All providers and plan managers who claim from NDIS plans",
-      "when": "1 December 2026",
-      "what_to_do": "Review unsubmitted claims and invoices before 1 December, and keep service dates accurate.",
+      "when": "From 1 December 2026",
+      "what_to_do": "Claim soon after each support, keep records showing it was delivered, and follow up unpaid invoices.",
       "status": "VERIFIED",
       "source_url": "https://www.ndis.gov.au/news/11764-new-90-day-claiming-timeframe-starts-1-december-2026",
       "source_published": "2026-11-18"
     },
     {
-      "headline": "Reminder: four price limits rise on 1 December",
+      "headline": "Reminder: four price limits rise from 1 December",
       "whats_changing": "Maximum prices rise for house cleaning, house or yard maintenance, personal domestic activities, and specialised home-based help for a child. Item numbers and claiming don't change.",
       "who_it_affects": "Providers who claim any of these four items",
       "when": "Supports delivered from 1 December 2026",
-      "what_to_do": "Check the new limits, and agree any service agreement price changes with participants first.",
+      "what_to_do": "Check the new limits in the updated Pricing Schedule (due 1 December), and agree any price changes with participants first.",
       "status": "VERIFIED",
       "source_url": "https://www.ndis.gov.au/news/11733-ndis-price-increase-1-december-2026-gender-based-undervaluation-priority-awards-review",
       "source_published": "2026-10-19"
