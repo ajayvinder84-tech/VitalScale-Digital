@@ -3,6 +3,17 @@
 What went live on vitalscaledigital.com.au, newest first. (The older log is on Ajay's PC:
 D:\Claude Code\VitalScale\NDIS News\deploy_log.md.)
 
+## 2 Dec 2026: page title on /ndis-website-design
+
+- **What:** the page title (the blue line in Google) changed from "NDIS Website Design for Providers |
+  VitalScale Digital" to "NDIS Website Design | Web Design for NDIS Providers | VitalScale", so it
+  also matches the "ndis web design" searches. Nothing visible on the page changed.
+- **Why:** Search Console, 1 to 28 Nov: 4,110 impressions and 1 click on this page (Agent inbox row
+  212).
+- **Checked before publishing:** build x3, structured-data audit, all pages and links, the page at
+  1366px and 390px.
+- **Not checked:** the live site (the cloud computer can't open it).
+
 ## 30 Nov 2026: lead source tracking on every form
 
 - **What:** every form now sends, with the enquiry: campaign tags from the link (`utm_source`,
