@@ -118,7 +118,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
 }
 
 // How people find us (30 Nov 2026). Nothing here is a cookie and nothing leaves the browser until a
-// form is sent. We keep, for this visit only: campaign tags from the link (utm_source and friends),
+// form is sent. We keep, for this visit only: campaign tags from the link (src, utm_source and friends),
 // the site the visitor came from, and the first page they opened. Each form also gets one optional
 // question, "How did you find us?". All of it travels with the form so Ajay can see what works.
 (function () {
@@ -128,7 +128,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     var query = new URLSearchParams(window.location.search), ref = "";
     try { if (document.referrer && new URL(document.referrer).host !== window.location.host) ref = new URL(document.referrer).host; } catch (e) {}
     source = {
-      utm_source: query.get("utm_source") || "", utm_medium: query.get("utm_medium") || "", utm_campaign: query.get("utm_campaign") || "",
+      src: query.get("src") || "", utm_source: query.get("utm_source") || "", utm_medium: query.get("utm_medium") || "", utm_campaign: query.get("utm_campaign") || "",
       referrer: ref, landing_page: window.location.pathname
     };
     try { sessionStorage.setItem(KEY, JSON.stringify(source)); } catch (e) {}

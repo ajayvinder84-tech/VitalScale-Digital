@@ -3,6 +3,19 @@
 What went live on vitalscaledigital.com.au, newest first. (The older log is on Ajay's PC:
 D:\Claude Code\VitalScale\NDIS News\deploy_log.md.)
 
+## 7 Dec 2026: forms keep the `?src=` tag from the link
+
+- **What:** a link like `/auditor-test?src=yt-2` or `/ndis-policy-checklist?src=fb` now carries its
+  tag with the sign-up, on every form, even if the visitor opens another page first. It shows in the
+  enquiry email ("Lead source: ... | src: yt-2") and goes to the Activepieces webhook twice: inside
+  `source` and as its own `src` field. Nothing visible on the pages changed. No cookie.
+- **Why:** Agent inbox rows 276 (5) and 282.
+- **Checked before publishing:** `node --check`; a Worker test with pretend entries (tag, no tag,
+  junk tag, Auditor Test); the forms on a local copy; build x3, structured-data audit, all pages at
+  1366px and 390px, all internal links.
+- **Not checked:** the live site and the Leads sheet (the cloud computer can't open them). If the
+  sheet needs a `src` column, the Activepieces flow must map the new `src` field.
+
 ## 2 Dec 2026: page title on /ndis-website-design
 
 - **What:** the page title (the blue line in Google) changed from "NDIS Website Design for Providers |

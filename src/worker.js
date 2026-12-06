@@ -174,6 +174,7 @@ async function handleEnquiry(request, env, ctx) {
     marketing_consent: consent ? "YES" : "NO",
     received: `${received} (Melbourne time)`,
     source: source.text,
+    src: source.src,
   });
   // The logo email goes out in the background once the sign-up has been sent.
   if (canSendLogo) {
@@ -278,6 +279,7 @@ async function handleAuditorTest(form, env, ctx) {
     marketing_consent: followUp ? "YES" : "NO",
     received: `${received} (Melbourne time)`,
     source: source.text,
+    src: source.src,
   });
   return json({ success: true });
 }
@@ -417,10 +419,11 @@ function leadSource(form, page) {
   const clean = (field, max) => String(form.get(field) ?? "").replace(/[^\w .:/?&=%+-]/g, "").trim().slice(0, max);
   const found = FOUND_US.includes(String(form.get("found_us") ?? "")) ? String(form.get("found_us")) : "";
   const utm = ["utm_source", "utm_medium", "utm_campaign"].map((field) => clean(field, 60)).filter(Boolean).join(" / ");
+  const src = clean("src", 40);
   const referrer = clean("referrer", 120);
   const landing = clean("landing_page", 120);
-  const text = [`Website form /${page}`, found, referrer && `from ${referrer}`, utm && `utm: ${utm}`, landing && `first page ${landing}`].filter(Boolean).join(" | ");
-  return { found, utm, referrer, landing, text };
+  const text = [`Website form /${page}`, src && `src: ${src}`, found, referrer && `from ${referrer}`, utm && `utm: ${utm}`, landing && `first page ${landing}`].filter(Boolean).join(" | ");
+  return { found, src, utm, referrer, landing, text };
 }
 
 function sendFailed() {
