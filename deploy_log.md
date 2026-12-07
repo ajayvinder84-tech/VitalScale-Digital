@@ -3,6 +3,20 @@
 What went live on vitalscaledigital.com.au, newest first. (The older log is on Ajay's PC:
 D:\Claude Code\VitalScale\NDIS News\deploy_log.md.)
 
+## 7 Dec 2026: Meta Pixel
+
+- **What:** Meta Pixel 1431855922179438 in `site/site.js`: PageView on every NDIS page, Lead after
+  the Auditor Test results are sent and after the checklist sign-up. Automatic form and button
+  detection is off and no personal details are passed. Not loaded when the browser sends "do not
+  track" or Global Privacy Control. The EV pages don't load `site.js`, so they have no pixel.
+- **Privacy policy:** the "no advertising or tracking cookies" sentence is replaced by a paragraph
+  about the Meta Pixel and its cookie; date 7 December 2026.
+- **Why:** Ajay, 7 Dec in chat (pixel ID and "Yes publish"); Agent inbox rows 268 and 332.
+- **Checked before publishing:** build x3, structured-data audit, 29 pages at 1366px and 390px, 25
+  internal links, a browser test of the events (pages, checklist sign-up, full Auditor Test, EV page,
+  privacy signal on). The privacy paragraph scored 44 on the humaniser; Ajay read it and approved.
+- **Not checked:** the live site and Meta Events Manager (not reachable from the cloud computer).
+
 ## 7 Dec 2026: one path (two free steps), Christmas Gap Check, Punjabi WhatsApp line
 
 - **What:** the free week, free demo, Google visibility check and Start pages are out of every menu,
