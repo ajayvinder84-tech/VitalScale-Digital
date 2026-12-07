@@ -29,3 +29,10 @@
 /blog/ndis-referrals /blog/how-to-get-ndis-clients 301
 /blog/ndis-referrals/ /blog/how-to-get-ndis-clients 301
 /blog/ndis-referrals.html /blog/how-to-get-ndis-clients 301
+# One path (Ajay, 7 Dec 2026): the free week and the Start page send visitors to the Auditor Test. The pages stay in the repo.
+/free-week /auditor-test 301
+/free-week/ /auditor-test 301
+/free-week.html /auditor-test 301
+/start /auditor-test 301
+/start/ /auditor-test 301
+/start.html /auditor-test 301

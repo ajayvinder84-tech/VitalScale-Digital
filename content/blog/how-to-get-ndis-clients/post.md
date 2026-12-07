@@ -94,7 +94,7 @@ From 20 November 2026, [new rules](https://www.legislation.gov.au/C2026A00066/as
 
 Being easy to find also means showing up each week where coordinators look.
 
-Want to see what yours could look like? [Get a free week of posts](/free-week).
+Want to know how your business would look to an auditor? [Take the free 4-minute Auditor Test](/auditor-test).
 
 ## Common questions
 

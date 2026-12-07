@@ -6,6 +6,11 @@
   var form = document.getElementById("at-form");
   var screensBox = document.getElementById("at-screens");
   var resultsBox = document.getElementById("at-results");
+  // True until the end of the given day in Melbourne (YYYY-MM-DD). Used for dated offers.
+  function offerOpen(until) {
+    try { return new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Melbourne" }).format(new Date()) <= until; } catch (e) { return false; }
+  }
+
   var intro = document.getElementById("at-intro");
   var test = document.getElementById("at-test");
   var startBtn = document.getElementById("at-start");
@@ -151,6 +156,7 @@
       (T.NOT_REGISTERED_TYPES.indexOf(type) >= 0 ? '<p class="at-not-registered">' + esc(T.NOT_REGISTERED) + "</p>" : "") +
       '<div class="at-next"><h3>What next?</h3>' +
       "<p>Our $166 Policy vs Practice Gap Check is the next step. We read up to 5 of your policies, compare them with how your team actually works, and show you where they don't match. You get a written gap report with a plain-English fix for each gap, and a 30-minute call with Ajay. If you go ahead with our Policy + Evidence System within 30 days, the full $166 comes off.</p>" +
+      (offerOpen("2026-12-24") ? '<p class="offer-note"><strong>Christmas offer:</strong> our Policy vs Practice Gap Check is $94 inc GST (usually $166) when you book by 24 December 2026.</p>' : "") +
       '<div class="btn-row"><a class="btn btn-primary" href="/policy-check?from=auditor-test">Book the Gap Check</a></div>' +
       '<p class="at-alt">Not ready for that? <a href="/ndis-policy-checklist">Get the free NDIS policy checklist</a></p></div>';
     form.hidden = true;

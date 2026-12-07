@@ -155,3 +155,13 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     });
   });
 })();
+
+// Dated offers: an element with data-until="YYYY-MM-DD" is shown until the end of that day in
+// Melbourne and stays hidden after it.
+(function () {
+  var today;
+  try { today = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Melbourne" }).format(new Date()); } catch (e) { return; }
+  document.querySelectorAll("[data-until]").forEach(function (el) {
+    if (today <= el.getAttribute("data-until")) el.hidden = false;
+  });
+})();

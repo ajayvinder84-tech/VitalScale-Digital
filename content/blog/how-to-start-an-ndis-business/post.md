@@ -124,7 +124,7 @@ The first participant is the hardest part, because you have no track record yet.
 6. Learn the price limits, invoice fast for the 90-day rule, and keep records for 7 years.
 7. Get your website and Google Business Profile ready before you need referrals.
 
-If you want your policies right from the start, our [policy writing service for NDIS providers](/ndis-policies-and-procedures) writes them in plain English for the new NDIS rules. Not sure where to begin? [See the ways to start](/start): a free week of posts, a free website demo, or a $166 check.
+If you want your policies right from the start, our [policy writing service for NDIS providers](/ndis-policies-and-procedures) writes them in plain English for the new NDIS rules. Not sure where to begin? [Take the free 4-minute Auditor Test](/auditor-test).
 
 ## Common questions
 

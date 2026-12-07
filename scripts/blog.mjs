@@ -361,16 +361,10 @@ const START_HERE = [
   { match: /polic|procedure|audit|standard|complian|registration/i, accent: "policies", heading: "Start with a $166 Gap Check",
     text: "We compare up to 5 of your policies with how your team works.",
     button: ["Check my policies, $166", "/policy-check.html"], service: ["See policies", "/ndis-policies-and-procedures.html"] },
-  { match: /social|marketing|client|enquir|referral|grow/i, accent: "social", heading: "Start with a free week of posts",
-    text: "We design 3 single-image posts and 1 carousel for your business. You upload them.",
-    button: ["Get a free week of posts", "/free-week.html"], service: ["See Scroll-stopping Social Media", "/ndis-marketing.html"] },
-  { match: /website|web design/i, accent: "websites", heading: "Start with a free website demo",
-    text: "A homepage demo designed for your business, shown on a computer and a phone.",
-    button: ["Get a free website demo", "/free-demo.html"], service: ["See websites", "/ndis-website-design.html"] },
 ];
-const START_ANY = { accent: null, heading: "Three ways to start. All three are free.",
-  text: "Pick the one you need help with: social media, your website or your policies.",
-  button: ["All the ways to start", "/start.html"], service: null };
+const START_ANY = { accent: null, heading: "Start with the free Auditor Test",
+  text: "12 questions, about 4 minutes. See how your NDIS business would look to an auditor, area by area, and what to fix first.",
+  button: ["Free 4-minute Auditor Test", "/auditor-test.html"], service: ["Free policy checklist", "/ndis-policy-checklist.html"] };
 
 function startHere(post) {
   const box = START_HERE.find((option) => option.match.test(post.category)) || START_ANY;
