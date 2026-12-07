@@ -1,37 +1,37 @@
 {
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-07",
   "approved_by": "Automatic weekly check",
-  "approved_on": "2026-11-30",
+  "approved_on": "2026-12-07",
   "items": [
     {
-      "headline": "Inducements ban in force: check your referral offers",
-      "whats_changing": "Providers can't offer cash, gift cards, vouchers or other benefits to get someone to choose them, stay with them or use more services. The Minister outlined the penalties on 26 November.",
-      "who_it_affects": "All providers, registered and unregistered",
-      "when": "In force since 20 November 2026",
-      "what_to_do": "Review any refer-a-friend rewards, sign-up gifts or similar offers against the NDIS Commission's provider fact sheet.",
+      "headline": "Unregistered providers: lower price limits from 1 January",
+      "whats_changing": "Unregistered providers will have lower price limits for some supports: 20% lower for some social, economic and civic participation supports, and 6% lower for some daily living supports. SIL, nursing and therapy aren't affected.",
+      "who_it_affects": "Unregistered providers supporting plan-managed participants",
+      "when": "From 1 January 2027",
+      "what_to_do": "Check which supports are affected once the NDIA publishes details, and talk with participants early.",
       "status": "VERIFIED",
-      "source_url": "https://www.health.gov.au/ministers/senator-the-hon-jenny-mcallister/media/multimillion-dollar-fines-and-potential-jail-time-for-cash-cigarettes-and-other-ndis-kickbacks-and-inducements",
-      "source_published": "2026-11-26"
+      "source_url": "https://www.ndis.gov.au/news/11789-pricing-changes-improve-quality-and-accountability-ndis",
+      "source_published": "2026-12-04"
     },
     {
-      "headline": "Reminder: 90-day claim window applies from 1 December",
-      "whats_changing": "From 1 December, claims must be submitted within 90 days of the day a support was delivered. Later claims won't be paid unless exceptional circumstances apply.",
-      "who_it_affects": "All providers and plan managers who claim from NDIS plans",
-      "when": "From 1 December 2026",
-      "what_to_do": "Claim soon after each support, keep records showing it was delivered, and follow up unpaid invoices.",
+      "headline": "90-day claim rule now in force: claim promptly",
+      "whats_changing": "Claims must now be lodged within 90 days of a support being delivered, down from 2 years. The NDIA can ask for evidence and stop a payment if delivery isn't shown.",
+      "who_it_affects": "Providers and plan managers who claim from NDIS plans",
+      "when": "In force since 1 December 2026",
+      "what_to_do": "Claim soon after each support and keep clear records showing it was delivered.",
       "status": "VERIFIED",
-      "source_url": "https://www.ndis.gov.au/news/11764-new-90-day-claiming-timeframe-starts-1-december-2026",
+      "source_url": "https://www.ndis.gov.au/news/11787-ndis-claiming-rules-tightened-protect-participants-bad-actors",
+      "source_published": "2026-12-03"
+    },
+    {
+      "headline": "Coming up: plan renewals start 1 February",
+      "whats_changing": "Renewed plans will last 12 months, drop once-off supports and apply the budget reductions for community participation and daily living skills. Some plan end dates will come forward.",
+      "who_it_affects": "Community participation and daily living skills providers, and support coordinators",
+      "when": "From 1 February 2027",
+      "what_to_do": "Check whether this applies to your participants, and talk early about plan end dates and service agreements.",
+      "status": "VERIFIED",
+      "source_url": "https://www.ndis.gov.au/news/11762-plan-renewals-starting-1-february-2027",
       "source_published": "2026-11-18"
-    },
-    {
-      "headline": "Reminder: four price limits rise from 1 December",
-      "whats_changing": "Maximum prices rise for house cleaning, house or yard maintenance, personal domestic activities, and specialised home-based help for a child. Item numbers and claiming don't change.",
-      "who_it_affects": "Providers who claim any of these four items",
-      "when": "Supports delivered from 1 December 2026",
-      "what_to_do": "Check the new limits in the updated Pricing Schedule (due 1 December), and agree any price changes with participants first.",
-      "status": "VERIFIED",
-      "source_url": "https://www.ndis.gov.au/news/11733-ndis-price-increase-1-december-2026-gender-based-undervaluation-priority-awards-review",
-      "source_published": "2026-10-19"
     },
     {
       "headline": "Digital platforms: worker screening rules start 1 January",

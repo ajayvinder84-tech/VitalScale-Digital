@@ -2,9 +2,32 @@
   "hidden": [
     "Gifts and perks to win clients are banned",
     "Claims must be made within 90 days",
-    "New ban on inducements starts 20 November"
+    "New ban on inducements starts 20 November",
+    "Reminder: 90-day claim window applies from 1 December"
   ],
   "items": [
+    {
+      "headline": "Inducements ban in force: check your referral offers",
+      "whats_changing": "Providers can't offer cash, gift cards, vouchers or other benefits to get someone to choose them, stay with them or use more services. The Minister outlined the penalties on 26 November.",
+      "who_it_affects": "All providers, registered and unregistered",
+      "when": "In force since 20 November 2026",
+      "what_to_do": "Review any refer-a-friend rewards, sign-up gifts or similar offers against the NDIS Commission's provider fact sheet.",
+      "status": "VERIFIED",
+      "source_url": "https://www.health.gov.au/ministers/senator-the-hon-jenny-mcallister/media/multimillion-dollar-fines-and-potential-jail-time-for-cash-cigarettes-and-other-ndis-kickbacks-and-inducements",
+      "source_published": "2026-11-26",
+      "last_checked": "2026-11-30"
+    },
+    {
+      "headline": "Reminder: four price limits rise from 1 December",
+      "whats_changing": "Maximum prices rise for house cleaning, house or yard maintenance, personal domestic activities, and specialised home-based help for a child. Item numbers and claiming don't change.",
+      "who_it_affects": "Providers who claim any of these four items",
+      "when": "Supports delivered from 1 December 2026",
+      "what_to_do": "Check the new limits in the updated Pricing Schedule (due 1 December), and agree any price changes with participants first.",
+      "status": "VERIFIED",
+      "source_url": "https://www.ndis.gov.au/news/11733-ndis-price-increase-1-december-2026-gender-based-undervaluation-priority-awards-review",
+      "source_published": "2026-10-19",
+      "last_checked": "2026-11-30"
+    },
     {
       "headline": "Plan management: new registrations paused from 18 November",
       "whats_changing": "The NDIS Commission won't approve new applications to register for plan management, or add it, except in extenuating circumstances. Applications submitted before 18 November are assessed as usual.",
