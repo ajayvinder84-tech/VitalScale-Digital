@@ -3,6 +3,18 @@
 What went live on vitalscaledigital.com.au, newest first. (The older log is on Ajay's PC:
 D:\Claude Code\VitalScale\NDIS News\deploy_log.md.)
 
+## 7 Dec 2026: 90-day claiming rule shown as "in force"
+
+- **What:** the 90-day section and its 5 questions on `/ndis-changes`, and one line on
+  `/ndis-policy-checklist`, now say the rule has applied since 1 December 2026 (they said "from 1
+  December" and "lodge older claims before then"). The last question is now "What should I do now?"
+  and uses the "what to do" words from this week's news item. No new facts.
+- **Why:** Ajay, 7 Dec in chat: "Update the 90-day lines to now in force. No need to show me first."
+- **Checked before publishing:** build x3, structured-data audit, 29 pages at 1366px and 390px, 27
+  internal links, screenshots. Humaniser: 62.7 on the changed lines (short text; the old live wording
+  scored 57.3).
+- **Not checked:** the live site (the cloud computer can't open it).
+
 ## 7 Dec 2026: forms keep the `?src=` tag from the link
 
 - **What:** a link like `/auditor-test?src=yt-2` or `/ndis-policy-checklist?src=fb` now carries its
