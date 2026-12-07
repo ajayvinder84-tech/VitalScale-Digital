@@ -130,7 +130,7 @@
     fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
       .then(function (r) { return r.ok; })
       .catch(function () { return false; })
-      .then(function (sent) { results(result, type, sent); });
+      .then(function (sent) { if (sent && window.vsLead) window.vsLead(); results(result, type, sent); });
   });
 
   function results(result, type, sent) {

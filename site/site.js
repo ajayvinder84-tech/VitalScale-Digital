@@ -165,3 +165,27 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     if (today <= el.getAttribute("data-until")) el.hidden = false;
   });
 })();
+
+// Meta Pixel (Ajay, 7 Dec 2026): counts page views and free-step sign-ups that come from our ads.
+// It sends no names, emails or form answers: automatic form and button detection is switched off,
+// and we never pass personal details to it. It isn't loaded when the browser asks not to be tracked.
+// The EV pages don't load this file, so they have no pixel.
+(function () {
+  var ID = "1431855922179438";
+  window.vsLead = function () {};
+  if (navigator.globalPrivacyControl || navigator.doNotTrack === "1") return;
+  !function (f, b, e, v, n, t, s) {
+    if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+    if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = [];
+    t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+  }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+  fbq("set", "autoConfig", false, ID);
+  fbq("init", ID);
+  fbq("track", "PageView");
+  window.vsLead = function () { fbq("track", "Lead"); };
+  // The checklist form says thanks on the same page, so that is its thank-you step.
+  document.addEventListener("enquiry:sent", function (e) {
+    var page = e.target.elements && e.target.elements.page;
+    if (page && page.value === "policy-checklist-pdf") window.vsLead();
+  });
+})();
