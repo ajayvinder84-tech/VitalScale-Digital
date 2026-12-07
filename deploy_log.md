@@ -3,6 +3,28 @@
 What went live on vitalscaledigital.com.au, newest first. (The older log is on Ajay's PC:
 D:\Claude Code\VitalScale\NDIS News\deploy_log.md.)
 
+## 7 Dec 2026: one path (two free steps), Christmas Gap Check, Punjabi WhatsApp line
+
+- **What:** the free week, free demo, Google visibility check and Start pages are out of every menu,
+  button, footer, blog box, `llms.txt` and the sitemap (free week and Start only). `/free-week` and
+  `/start` 301 to `/auditor-test`; no page was deleted. The header button is "Free Auditor Test".
+  The "free week" and "free demo" start boxes are gone from the social, websites and Bloom Care
+  pages. The free-week Offer is out of the schema.
+- **Christmas offer:** "$94 inc GST when you book by 24 December 2026" note on `/policy-check`, and a
+  short note on `/ndis-policy-checklist` and the Auditor Test results. The notes carry
+  `data-until="2026-12-24"` and hide themselves after that day (Melbourne time). Take the markup out
+  after 25 Dec.
+- **Punjabi line** linked to wa.me/61406970615 on `/auditor-test`, `/ndis-policy-checklist` and
+  `/policy-check`.
+- **Blog posts:** the closing link in "how to get NDIS clients" and "how to start an NDIS business"
+  now points to the Auditor Test (Ajay approved the words in chat).
+- **Why:** Ajay, 7 Dec in chat (answers 1 to 4 and "Yes, publish"); Agent inbox rows 276, 328, 329,
+  332, 333.
+- **Checked before publishing:** build x3, structured-data audit, 29 pages at 1366px and 390px, 25
+  internal links, the redirects, the offer note on 7 Dec and on 25 Dec (hidden), screenshots.
+  Humaniser 61 on the new sentences (too short to judge); Ajay read them.
+- **Not checked:** the live site (the cloud computer can't open it).
+
 ## 7 Dec 2026: 90-day claiming rule shown as "in force"
 
 - **What:** the 90-day section and its 5 questions on `/ndis-changes`, and one line on
