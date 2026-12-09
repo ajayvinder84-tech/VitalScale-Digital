@@ -370,7 +370,7 @@ function startHere(post) {
   const box = START_HERE.find((option) => option.match.test(post.category)) || START_ANY;
   const service = box.service ? `<a class="link-arrow" href="${box.service[1]}">${escape(box.service[0])}</a>` : "";
   const changes = isChangePost(post)
-    ? `\n  <p class="post-changes-link"><a class="link-arrow" href="/ndis-changes.html">See all the NDIS changes for 2026</a></p>` : "";
+    ? `\n  <p class="post-changes-link"><a class="link-arrow" href="/ndis-changes.html">See the latest NDIS changes for providers</a></p>` : "";
   return `<section class="start-section post-start"><div class="wrap">${changes}
   <div class="start-block${box.accent ? ` accent-${box.accent}` : ""}"><div class="stack"><span class="eyebrow">Start here</span><h2>${escape(box.heading)}</h2><p class="muted">${escape(box.text)}</p></div><div class="start-actions"><a class="btn btn-primary" href="${box.button[1]}">${escape(box.button[0])}</a>${service}</div></div>
 </div></section>`;

@@ -228,7 +228,8 @@ function faq90() { return [["What is the 90-day rule for NDIS claims?", "Since 1
 
 function renderChangesPage(template, { items, last_checked }, posts) {
   const url = "https://vitalscaledigital.com.au/ndis-changes";
-  const title = "NDIS Changes 2026: What Providers Need to Know | VitalScale";
+  // The month in the title follows the "last checked" date, so it updates itself with each Monday refresh.
+  const title = `NDIS Changes for Providers: ${formatDate(last_checked).replace(/^\d+ /, "")} | VitalScale`;
   const description = "The NDIS changes and reforms that affect providers, in plain English, checked against official NDIS sources every Monday.";
   // Each change has its own address on the page (/ndis-changes#its-headline), so posts can link to it.
   const anchor = (item) => item.headline.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");

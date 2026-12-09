@@ -2,6 +2,8 @@
    underlined nav, black pill buttons with arrows, full-width black panels in place of photos,
    warm-white bands for rhythm. Deliberately single-theme: every colour is set explicitly.
    Since Nov 2026 the "Dark hero theme" block at the end restyles the header and top section. */
+/* DM Sans is served from this site (no outside font request). */
+@font-face { font-family: "DM Sans"; font-style: normal; font-display: swap; font-weight: 100 1000; src: url("/fonts/dm-sans.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
 :root {
   --black: #1F2B28;      /* brand Ink, used as black */
   --white: #FFFFFF;
@@ -60,7 +62,7 @@ strong { font-weight: 600; }
 }
 .site-header .wrap { display: flex; align-items: center; gap: 16px 32px; padding-block: 14px; flex-wrap: wrap; }
 .brand { display: inline-flex; margin-right: auto; }
-.brand img { height: 48px; width: auto; display: block; }
+.brand img { height: 48px; width: auto; aspect-ratio: 120 / 37; display: block; }
 .nav { display: flex; gap: 6px 26px; flex-wrap: wrap; font-size: 0.95rem; }
 .nav a { color: var(--black); text-decoration: underline; text-decoration-color: transparent; padding: 4px 0; }
 .nav a:hover, .nav a[aria-current="page"] { text-decoration-color: currentColor; }

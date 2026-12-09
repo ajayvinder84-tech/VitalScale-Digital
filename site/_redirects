@@ -16,8 +16,8 @@
 /about / 301
 /contact /#book 301
 /contact/ /#book 301
-/how-to-find-clients-for-ndis-what-actually-works /ndis-marketing 301
-/how-to-find-clients-for-ndis-what-actually-works/ /ndis-marketing 301
+/how-to-find-clients-for-ndis-what-actually-works /blog/how-to-get-ndis-clients 301
+/how-to-find-clients-for-ndis-what-actually-works/ /blog/how-to-get-ndis-clients 301
 /article-reviews.html /blog 301
 /article-reviews /blog 301
 /insights /blog 301
@@ -36,3 +36,13 @@
 /start /auditor-test 301
 /start/ /auditor-test 301
 /start.html /auditor-test 301
+# Old addresses still linked from old posts and Google (SEO pick-up, 9 Dec 2026).
+/policy-checklist-pdf /ndis-policy-checklist 301
+/policy-checklist-pdf/ /ndis-policy-checklist 301
+/policy-checklist /ndis-policy-checklist 301
+/policy-checklist/ /ndis-policy-checklist 301
+/checklist /ndis-policy-checklist 301
+/checklist/ /ndis-policy-checklist 301
+/case-studies /work/bloom-care 301
+/case-studies/ /work/bloom-care 301
+/case-studies.html /work/bloom-care 301

@@ -3,6 +3,24 @@
 What went live on vitalscaledigital.com.au, newest first. (The older log is on Ajay's PC:
 D:\Claude Code\VitalScale\NDIS News\deploy_log.md.)
 
+## 9 Dec 2026: Wednesday SEO pick-up (speed, old addresses, titles)
+
+- **Speed (inbox row 305):** the DM Sans font is now served from the site (`site/fonts/dm-sans.woff2`,
+  preloaded, cached for a year) instead of Google Fonts, on all 26 pages and the blog template. The
+  header logo has a fixed shape in the CSS. Layout shift measured 0 on 8 pages at both widths.
+- **Old addresses (rows 349 and 305):** 301s for `/policy-checklist-pdf`, `/policy-checklist` and
+  `/checklist` to `/ndis-policy-checklist` (a `?src=` is kept); `/case-studies` to `/work/bloom-care`;
+  `/how-to-find-clients-for-ndis-what-actually-works` now goes to `/blog/how-to-get-ndis-clients`.
+- **Titles (rows 303 and 304):** `/auditor-test` title and description as the SEO Manager wrote them;
+  `/ndis-changes` title is "NDIS Changes for Providers: <month year>", taken from the last-checked date.
+  The link under NDIS-change blog posts reads "See the latest NDIS changes for providers".
+- **Not done:** the "How to prepare for an NDIS audit" section (official pages can't be opened from the
+  cloud), the new checklist link sentence and the WhatsApp thank-you line (new wording, waiting for
+  Ajay), home page image sizes.
+- **Checked before publishing:** build x3, structured-data audit 0 problems, 29 pages at 1366px and
+  390px, redirects tested, screenshots looked at.
+- **Not checked:** the live site (the cloud computer can't open it).
+
 ## 7 Dec 2026: Meta Pixel
 
 - **What:** Meta Pixel 1431855922179438 in `site/site.js`: PageView on every NDIS page, Lead after
