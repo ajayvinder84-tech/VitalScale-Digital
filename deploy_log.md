@@ -3,6 +3,13 @@
 What went live on vitalscaledigital.com.au, newest first. (The older log is on Ajay's PC:
 D:\Claude Code\VitalScale\NDIS News\deploy_log.md.)
 
+## 9 Dec 2026: WhatsApp line on the two thank-you steps
+
+- **What:** "Questions? Reply to that email or WhatsApp 0406 970 615." after the checklist sign-up, and
+  "Questions? WhatsApp 0406 970 615" under the Auditor Test results. Inbox row 344.
+- **Why:** Ajay, 9 Dec in chat (confirmed the number and "WhatsApp, yes").
+- **Checked:** build x3, structured-data audit, Auditor Test run to the results screen at both widths.
+
 ## 9 Dec 2026: no GST wording, Gap Check $94 to 16 Jan, pay button, trust line, shorter menu
 
 - **Why:** Ajay, 9 Dec in chat ("Publish: yes", trust line yes, menu yes); Agent inbox rows 403, 412, 415.
