@@ -55,6 +55,19 @@ asks.
 - **Lead magnets:** only `/free-google-visibility-check` is approved. `/ndis-search-map` and
   `/ndis-website-check` are on hold until Ajay says so.
 
+## Rules from Ajay, 9 Dec 2026 (in chat)
+
+- **No GST wording.** VitalScale isn't registered for GST. Never write "inc GST", "+GST" or mention GST
+  with our prices anywhere. Prices are just "$94", "$166" and so on.
+- **Gap Check price:** $94 until 16 January 2027, then $166 from 17 January. Say the end date once,
+  plainly, no countdowns. The dated notes and the Stripe pay button on `/policy-check` use
+  `data-until="2027-01-16"` and hide themselves; remove the markup after that date.
+- **Trust line:** "Checked by a Melbourne Registered Nurse" may sit as one small line under the main
+  heading (home and `/policy-check`). It is the one exception to the "no nurse" rule below; never in a
+  headline, title or button.
+- **30-day pause (to about 8 Jan 2027):** "Websites" and "More enquiries" are out of the top menu. The
+  pages and footer links stay. Put the two menu links back when Ajay says the pause is over.
+
 ## Standing approval (Ajay, 19 Nov 2026)
 
 - **Scheduled work publishes itself.** In the Monday "Website weekly to-do" and the Wednesday "SEO
@@ -109,7 +122,7 @@ when something new is retired, add it to both.
 
 **Before publishing:** three checks, and all three must pass.
 1. **Machine check:** run `node scripts/build.mjs --production` and the structured-data audit. Check every internal link, every changed page at 1366px and 390px (no errors, no sideways scroll), and the forms.
-2. **Words check:** compare every changed line word for word with the approved wording and Offers.md, including names, prices and "inc GST". No em dashes and no promised outcomes. Run the humaniser on anything new.
+2. **Words check:** compare every changed line word for word with the approved wording and Offers.md, including names and prices (never "inc GST"). No em dashes and no promised outcomes. Run the humaniser on anything new.
 3. **Eyes check:** look at screenshots of every changed page on a computer and a phone.
 
 **After publishing:** confirm that `main` is the exact commit that was checked. Then ask Ajay to open the live links, or check them yourself if the cloud computer can reach the site.

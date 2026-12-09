@@ -3,6 +3,26 @@
 What went live on vitalscaledigital.com.au, newest first. (The older log is on Ajay's PC:
 D:\Claude Code\VitalScale\NDIS News\deploy_log.md.)
 
+## 9 Dec 2026: no GST wording, Gap Check $94 to 16 Jan, pay button, trust line, shorter menu
+
+- **Why:** Ajay, 9 Dec in chat ("Publish: yes", trust line yes, menu yes); Agent inbox rows 403, 412, 415.
+- **GST:** every "inc GST" and GST mention removed from the NDIS pages, `llms.txt` and the schema
+  (VitalScale isn't registered for GST). The FAQ "Do your prices include GST?" now reads "Is the price
+  I see the price I pay?". The blog post about starting an NDIS business still explains GST for
+  providers; that is NDIS information, not our pricing.
+- **Gap Check:** $94 until 16 January 2027, then $166 from 17 January, on `/policy-check`, the checklist
+  page and the Auditor Test results (`data-until="2027-01-16"`). The "first week of January" delivery
+  line is gone. New "Pay for your Gap Check ($94)" button on `/policy-check` opens the Stripe payment
+  link from inbox row 412; it hides itself after 16 January.
+- **Trust line:** "Checked by a Melbourne Registered Nurse" under the main heading on the home page and
+  `/policy-check`.
+- **Menu:** "Websites" and "More enquiries" are out of the top menu until about 8 Jan 2027 (30-day
+  pause). Pages and footer links unchanged.
+- **Not done:** WhatsApp line on the thank-you steps (Ajay held it back).
+- **Checked before publishing:** build x3, structured-data audit 0 problems, 29 pages at 1366px and
+  390px, screenshots looked at. Humaniser not run on the short new lines; Ajay saw and approved them.
+- **Not checked:** the live site and the Stripe page (the cloud computer can't open them).
+
 ## 9 Dec 2026: Wednesday SEO pick-up (speed, old addresses, titles)
 
 - **Speed (inbox row 305):** the DM Sans font is now served from the site (`site/fonts/dm-sans.woff2`,

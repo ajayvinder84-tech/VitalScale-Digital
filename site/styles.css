@@ -1292,3 +1292,6 @@ body, body::before { background: var(--page); }
 .offer-pay .small { flex: 1 1 220px; }
 .pa-line { margin: 10px 0 0; font-size: 1rem; }
 .pa-line a { color: inherit; font-weight: 600; }
+
+/* Trust line under the main heading (Ajay, 9 Dec 2026) */
+.trust-line { margin: 14px 0 0; font-size: 0.95rem; font-weight: 600; letter-spacing: 0.01em; color: var(--black); }
