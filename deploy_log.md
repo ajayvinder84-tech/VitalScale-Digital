@@ -3,6 +3,14 @@
 What went live on vitalscaledigital.com.au, newest first. (The older log is on Ajay's PC:
 D:\Claude Code\VitalScale\NDIS News\deploy_log.md.)
 
+## 14 Dec 2026: Google rating badge and Bloom Care review
+
+- **What:** "5.0 on Google (3 reviews)", linked to our Google profile, on the home hero, the policies page
+  (under the main button), `/work` and the ad page `/ndis-policy-update`. Samira's Bloom Care Google review,
+  word for word, on `/work` and the ad page, with "Read it on Google".
+- **Why:** Ajay, 14 Dec in chat (count and wording checked by him on the live profile). Google Ads tag still TODO.
+- **Checked:** build x3, structured-data audit 0 problems, 32 pages at 1366px and 390px, links, screenshots.
+
 ## 14 Dec 2026: Our work page, Nurse By Choice case study, ad landing page
 
 - **What:** `/work/nurse-by-choice` (Ajay's patch, "a project we worked on"); new `/work` ("Our work": Nurse By

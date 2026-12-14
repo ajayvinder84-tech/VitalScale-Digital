@@ -64,7 +64,8 @@ asks.
 - **Ad page `/ndis-policy-update` (Ajay, 14 Dec 2026):** for Google Ads only. It stays noindex, out of the
   menu and out of the sitemap. $149 offer ends 16 January 2027. Its Google Ads conversion tag is still a TODO.
 - **Google rating and reviews:** show "5.0 on Google (N reviews)" only with the exact count Ajay gives, and
-  quote a review only word for word with name, date and link. Never guess either.
+  quote a review only word for word with name, date and link. Never guess either. Count is 3 (Ajay checked
+  14 Dec 2026); update it only when Ajay gives a new number. Gap Check stays $94 until 16 January (Ajay, 14 Dec).
 - **Gap Check price:** $94 until 16 January 2027, then $166 from 17 January. Say the end date once,
   plainly, no countdowns. The dated notes and the Stripe pay button on `/policy-check` use
   `data-until="2027-01-16"` and hide themselves; remove the markup after that date.
