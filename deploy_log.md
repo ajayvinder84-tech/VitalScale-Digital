@@ -226,3 +226,4 @@ D:\Claude Code\VitalScale\NDIS News\deploy_log.md.)
   webhook call without the secret, the right data with it, and the form still succeeding when the
   webhook is down; build x3, structured-data audit, links, privacy page at 1366px and 390px.
 - **Not checked:** the live site (the cloud computer can't open it). Ajay to send one test enquiry.
+- 2026-12-14: Nurse By Choice case study live at /work/nurse-by-choice (policies, website, print, SEO; real Search Console screenshot 8-11 Dec). Linked from home and policies pages, added to sitemap. Ajay asked to publish now for paid ads.
