@@ -183,6 +183,8 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   fbq("init", ID);
   fbq("track", "PageView");
   window.vsLead = function () { fbq("track", "Lead"); };
+  // Ad landing page: the pay button counts as a Lead when it is clicked.
+  document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("[data-lead]")) window.vsLead(); });
   // The checklist form says thanks on the same page, so that is its thank-you step.
   document.addEventListener("enquiry:sent", function (e) {
     var page = e.target.elements && e.target.elements.page;

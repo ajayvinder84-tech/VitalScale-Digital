@@ -3,6 +3,19 @@
 What went live on vitalscaledigital.com.au, newest first. (The older log is on Ajay's PC:
 D:\Claude Code\VitalScale\NDIS News\deploy_log.md.)
 
+## 14 Dec 2026: Our work page, Nurse By Choice case study, ad landing page
+
+- **What:** `/work/nurse-by-choice` (Ajay's patch, "a project we worked on"); new `/work` ("Our work": Nurse By
+  Choice, Bloom Care, "Facts you can look up"); "Our work" in every NDIS footer; home "Recent work" strip
+  links to `/work`; old `/work` redirect removed. New ad page `/ndis-policy-update` ($149, Stripe button,
+  noindex, not in menu or sitemap; Meta Lead fires when the button is clicked).
+- **Why:** Ajay, 14 Dec in chat ("Publish when your checks pass. No preview needed.").
+- **Left out, waiting on Ajay:** "5.0 on Google (N reviews)" badges and the Bloom Care Google review quote
+  (exact count, words, date and link not available from the cloud); Google Ads conversion tag (no ID yet, TODO
+  in the page).
+- **Checked:** build x3, structured-data audit 0 problems, 32 pages at 1366px and 390px with no errors or
+  sideways scroll, links, humaniser 83 and 85 (pass), screenshots viewed on computer and phone.
+
 ## 9 Dec 2026: WhatsApp line on the two thank-you steps
 
 - **What:** "Questions? Reply to that email or WhatsApp 0406 970 615." after the checklist sign-up, and
