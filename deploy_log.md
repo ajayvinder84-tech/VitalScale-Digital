@@ -3,6 +3,17 @@
 What went live on vitalscaledigital.com.au, newest first. (The older log is on Ajay's PC:
 D:\Claude Code\VitalScale\NDIS News\deploy_log.md.)
 
+## 15 Dec 2026: Get Paid Kit product page
+
+- **What:** new `/get-paid-kit` (Google Sheets kit, A$97 once, one button to Gumroad, Product and FAQ schema,
+  ad image and 4 screenshots from Ajay's zip). Added to the sitemap, `llms.txt` and the footer.
+- **Why:** Ajay, 15 Dec in chat ("Publish once the three checks and the speed test pass"; keep "GST line";
+  90-day wording confirmed by him on the NDIS guide page).
+- **Not done:** no link from `/ndis-policy-update` (its extra links are waiting on Ajay's one-button decision).
+- **Checked:** build x3, structured-data audit 0 problems, 33 pages at 1366px and 390px, links, Gumroad link
+  shows A$97, humaniser pass, screenshots, Lighthouse mobile 99/100/96/100 and desktop 100/100/96/100.
+- **Also:** Nurse By Choice case study confirmed live on the site (nothing needed fixing).
+
 ## 14 Dec 2026: Google rating badge and Bloom Care review
 
 - **What:** "5.0 on Google (3 reviews)", linked to our Google profile, on the home hero, the policies page

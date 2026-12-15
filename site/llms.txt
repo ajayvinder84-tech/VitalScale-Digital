@@ -19,6 +19,7 @@
 ## Start here
 
 - [Policy vs Practice Gap Check](https://vitalscaledigital.com.au/policy-check), $166: we compare up to 5 policies with how the team actually works, and the provider gets a written gap report and a 30-minute call. No participant information is ever needed.
+- [Get Paid Kit](https://vitalscaledigital.com.au/get-paid-kit), A$97 once: a Google Sheets kit for NDIS providers with 1 to 20 staff. Workers send a short shift note from their phone, the invoice fills itself in, and the sheet warns before the 90-day claim limit. It runs in the provider's own Google account and does not send claims to the NDIA.
 - [$166 checks](https://vitalscaledigital.com.au/checks): the Policy vs Practice Gap Check ($166: a written gap report plus a 30-minute call) and the Online Trust Check ($166: a video walkthrough, a 1-page checklist and a 20-minute call).
 - [Pricing](https://vitalscaledigital.com.au/pricing): one starting price per service, with what's included, what isn't, ongoing support and the reports clients get.
 

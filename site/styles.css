@@ -1313,3 +1313,12 @@ body, body::before { background: var(--page); }
 .g-quote blockquote p { margin: 0; }
 .g-quote figcaption { margin-top: 8px; font-size: 0.9rem; color: var(--grey); }
 #proof .g-quote { margin-top: 28px; max-width: 760px; }
+
+/* Get Paid Kit page (15 Dec 2026) */
+.kit-hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: clamp(24px, 5vw, 64px); align-items: center; }
+.kit-ad { margin: 0; }
+.kit-ad img { width: 100%; max-width: 420px; height: auto; display: block; border-radius: 14px; margin-inline: auto; }
+.steps.kit-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 32px; }
+.kit-steps img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 10px; background: #fff; order: -1; margin-bottom: 6px; }
+.kit-steps li::before { order: 0; }
+@media (max-width: 800px) { .kit-hero, .steps.kit-steps { grid-template-columns: minmax(0, 1fr); } }
